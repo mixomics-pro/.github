@@ -1,0 +1,35 @@
+name: Task
+description: A unit of work — feature, change, or chore
+labels: ["enhancement"]
+body:
+  - type: input
+    id: goal
+    attributes:
+      label: Goal
+      description: What outcome does this achieve, and why.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What is in scope, and explicitly what is out of scope.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How we know it is done — list checkable outcomes.
+      placeholder: |
+        - [ ] …
+        - [ ] tests added or updated
+        - [ ] docs updated
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: Affected repository / area
+    validations:
+      required: true

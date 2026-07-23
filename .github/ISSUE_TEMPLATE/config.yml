@@ -1,0 +1,3 @@
+# Force contributors (and their AI tools) to pick a template rather than opening
+# a blank issue.
+blank_issues_enabled: false
